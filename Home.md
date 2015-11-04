@@ -18,4 +18,8 @@
 ・ハローワールド
 #Enter the project folder and add an index.html file:
 プロジェクト フォルダーを入力し、index.html ファイルを追加します。
-#
+#Push it　Add, commit, and push your changes:
+・それをプッシュします。　追加、コミット、および、変更をプッシュします。
+#…and you're done!　Fire up a browser and go to http://username.github.io.
+・... そして終わったら!　ブラウザーを起動し、http://username.github.io に進みます。
+

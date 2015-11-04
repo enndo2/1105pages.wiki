@@ -4,7 +4,5 @@
 あなた GitHub のリポジトリから直接ホストされています。ちょうど編集、プッシュ、および変更は、ライブ。
 #Roll vanilla, or generate a site for your project to quickly get started.
 ロール バニラ、またはすぐにあなたのプロジェクトのサイトを生成します。
-#You get one site per GitHub account and organization, 
-and unlimited project sites. Ready? Let’s get started.
-GitHub のアカウントおよび組織あたり 1 つのサイトを取得します。
-無制限のプロジェクト サイト。準備ができて?では、始めましょう。
+#You get one site per GitHub account and organization, and unlimited project sites. Ready? Let’s get started.
+GitHub のアカウントおよび組織あたり 1 つのサイトを取得します。無制限のプロジェクト サイト。準備ができて?では、始めましょう。

@@ -11,6 +11,11 @@
 #If the first part of the repository doesn’t exactly match your username, it won’t work, so make sure to get it right.
 ・あなたのユーザ名をリポジトリの最初の部分が正確に一致しない場合それは動作しません、だから権利を取得することを確認します。
 #What git client are you using?
-・Ａ　terminal 
+・どのような git クライアントを使用していますか?
 #Clone the repository
 ・リポジトリのクローンを作成します。
+#Hello World
+・ハローワールド
+#Enter the project folder and add an index.html file:
+プロジェクト フォルダーを入力し、index.html ファイルを追加します。
+#
